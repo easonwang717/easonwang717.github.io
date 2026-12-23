@@ -17,7 +17,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-Yitu Wang is a Senior Research Scientist on the [AI and Systems Co-Design](https://aisystemcodesign.github.io/) team at Meta. He obtained Ph.D. degree in Computer Engineering from Duke University under the supervision of [Prof. Yiran Chen](https://ece.duke.edu/faculty/yiran-chen) in 2025. He received B.S.E. in Microelectronics from Fudan University in 2020.
+Yitu Wang is a Senior Research Scientist on the [AI and Systems Co-Design](https://aisystemcodesign.github.io/) team at Meta. He obtained Ph.D. degree in Computer Engineering from Duke University under the supervision of [Prof. Yiran Chen](https://ece.duke.edu/faculty/yiran-chen) in 2025. He received B.S.E. in Microelectronics from Fudan University in 2020. He is interested in how AI accelerator architecture and system can be tailored to large language model workloads.
 
 # 📖 Educations
 - *2020.08 - 2025.03*, Ph.D. in Computer Engineering at Duke University, Durham, North Carolina, USA.
@@ -27,6 +27,8 @@ Yitu Wang is a Senior Research Scientist on the [AI and Systems Co-Design](https
 # 💻 Experiences
 - *2025.04 - Present*, Senior Research Scientist at Meta, Menlo Park, California, USA.
   - AI and Systems Co-Design for Meta Training and Inference Accelerator (MTIA)
+  - End-to-End Projection, Performance Modeling, Kernel Development and Optimization
+  - Exploration of Next Generations of Accelerators
 - *2024.06 - 2023.09*, *2023.05 - 2023.08*, *2022.05 - 2022.08*, Research Intern at [Samsung Memory Solution Lab](https://semiconductor.samsung.com/us/about-us/us-office/us-r-and-d-labs/memory-labs/), San Jose, California, USA.
   - LLM System with Compute Express Link (CXL)
   - Learning-based Cache Policy in CXL-SSD
