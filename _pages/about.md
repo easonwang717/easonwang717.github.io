@@ -29,7 +29,7 @@ Yitu Wang is a Senior Research Scientist on the [AI and Systems Co-Design](https
   - AI and Systems Co-Design for Meta Training and Inference Accelerator (MTIA)
     - End-to-End Projection for LLM Inference on MTIAs
     - Performance Modeling, Kernel Development and Optimization
-    - Exploration of Next Generations of AI Chips
+    - Exploration of Next-Generation AI Chips
 - *2024.06 - 2023.09*, *2023.05 - 2023.08*, *2022.05 - 2022.08*, Research Intern at [Samsung Memory Solution Lab](https://semiconductor.samsung.com/us/about-us/us-office/us-r-and-d-labs/memory-labs/), San Jose, California, USA.
   - LLM System with Compute Express Link (CXL)
   - Learning-based Cache Policy in CXL-SSD
